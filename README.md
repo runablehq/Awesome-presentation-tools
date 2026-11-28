@@ -41,6 +41,7 @@ AI-powered tools that generate presentations from prompts, content, or simple te
 - [Slideoo](https://slideoo.ai) - AI presentation maker that transforms documents and ideas into slides. Real-time collaboration and export to multiple formats.
 - [PopAI](https://www.popai.pro) - AI assistant for creating presentations with smart content suggestions and visual enhancements.
 - [Kroma.ai](https://kroma.ai) - AI-powered presentation tool focused on sales and marketing decks. Automatic design suggestions and content optimization.
+- [AIPPT.org](https://aippt.org) - AI presentation maker that turns a topic, text, or PDF into an editable deck, with free in-browser tools to merge and compress PowerPoint files locally — no uploads, no sign-up, no watermark.
 
 ## AI-Powered (Enterprise & Advanced)
 
