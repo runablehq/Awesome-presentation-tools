@@ -126,6 +126,8 @@ Specialized tools for data-driven presentations, charts, and business intelligen
 - [Apache OpenOffice Impress](https://www.openoffice.org/product/impress.html) - Another free, open-source presentation tool with broad format support.
 - [Beamer](https://www.ctan.org/pkg/beamer) - LaTeX document class for creating presentations. Perfect for academic and scientific presentations with complex formulas.
 - [Pitch Deck](https://pitchdeck.com) - Specialized tool for startup pitch decks. Templates and guidance from successful fundraising decks.
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - Queue PowerPoint and PDF talks and send slides and presenter notes to separate screens.
+- [ProTimer](https://srdjankotarlic.github.io/protimer/) - Show a countdown on the speaker monitor and adjust the remaining time from the control desk.
 - [Slidedog](https://slidedog.com) - Multimedia presentation tool. Combine PowerPoint, PDFs, videos, and web pages in one seamless presentation.
 - [mmhmm](https://www.mmhmm.app) - Virtual camera app for video presentations. Add slides, effects, and dynamic layouts to video calls.
 - [Obsidian](https://obsidian.md) - Note-taking app with markdown-based presentation plugin support. Great for knowledge-driven presentations.
@@ -163,6 +165,7 @@ Enhance existing tools with additional functionality.
 - [Microsoft Copilot Pro for PowerPoint](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-copilot-pro) - AI assistance directly in PowerPoint. Design suggestions and content generation.
 - [Google Gemini in Slides](https://workspace.google.com) - AI-powered content suggestions and design assistance in Google Slides.
 - [Marp VS Code Extension](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) - Edit Marp presentations directly in VS Code with live preview.
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/) - OBS Studio plugin with separate sources for audience slides and presenter view in PowerPoint and PDF presentations.
 - [Reveal.js Plugins](https://revealjs.com/plugins/) - Extensive plugin ecosystem for Reveal.js presentations.
 
 ## Contribute

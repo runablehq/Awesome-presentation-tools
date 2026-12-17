@@ -126,6 +126,8 @@ Spezialisierte Tools für datengesteuerte Präsentationen, Diagramme und Busines
 - [Apache OpenOffice Impress](https://www.openoffice.org/product/impress.html) - Ein weiteres kostenloses Open-Source-Präsentationstool mit breiter Formatunterstützung.
 - [Beamer](https://www.ctan.org/pkg/beamer) - LaTeX-Dokumentenklasse zum Erstellen von Präsentationen. Perfekt für akademische und wissenschaftliche Präsentationen mit komplexen Formeln.
 - [Pitch Deck](https://pitchdeck.com) - Spezialisiertes Tool für Startup-Pitch-Decks. Vorlagen und Anleitungen von erfolgreichen Fundraising-Präsentationen.
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - PowerPoint- und PDF-Vorträge vorbereiten und Folien und Vortragsnotizen auf getrennten Bildschirmen anzeigen.
+- [ProTimer](https://srdjankotarlic.github.io/protimer/de/) - Zeigt die verbleibende Redezeit auf dem Bühnenmonitor an. Die Regie kann die Zeit während des Vortrags anpassen.
 - [Slidedog](https://slidedog.com) - Multimedia-Präsentationstool. Kombinieren Sie PowerPoint, PDFs, Videos und Webseiten in einer nahtlosen Präsentation.
 - [mmhmm](https://www.mmhmm.app) - Virtuelle Kamera-App für Videopräsentationen. Fügen Sie Folien, Effekte und dynamische Layouts zu Videoanrufen hinzu.
 - [Obsidian](https://obsidian.md) - Notiz-App mit Unterstützung für Markdown-basierte Präsentations-Plugins. Ideal für wissensbasierte Präsentationen.
@@ -163,6 +165,7 @@ Erweitern Sie bestehende Tools mit zusätzlichen Funktionen.
 - [Microsoft Copilot Pro for PowerPoint](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-copilot-pro) - KI-Unterstützung direkt in PowerPoint. Designvorschläge und Inhaltsgenerierung.
 - [Google Gemini in Slides](https://workspace.google.com) - KI-gestützte Inhaltsvorschläge und Designunterstützung in Google Slides.
 - [Marp VS Code Extension](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) - Bearbeiten Sie Marp-Präsentationen direkt in VS Code mit Echtzeit-Vorschau.
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/de/) - Plugin für OBS Studio mit getrennten Quellen für Folien und Referentenansicht bei PowerPoint- und PDF-Präsentationen.
 - [Reveal.js Plugins](https://revealjs.com/plugins/) - Umfangreiches Plugin-Ökosystem für Reveal.js-Präsentationen.
 
 ## Mitwirken

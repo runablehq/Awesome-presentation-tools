@@ -126,6 +126,8 @@
 - [Apache OpenOffice Impress](https://www.openoffice.org/product/impress.html) - 另一个免费的开源演示工具，支持多种格式。
 - [Beamer](https://www.ctan.org/pkg/beamer) - 用于创建演示文稿的 LaTeX 文档类。非常适合包含复杂公式的学术和科学演示。
 - [Pitch Deck](https://pitchdeck.com) - 专为初创公司融资演示文稿设计的工具。提供成功融资案例的模板和指导。
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - 按演讲顺序排列 PowerPoint 和 PDF 文件，在不同屏幕上分别显示幻灯片和演讲者备注。
+- [ProTimer](https://srdjankotarlic.github.io/protimer/) - 在演讲者的返看屏上显示倒计时，工作人员可在演讲过程中从控制台调整剩余时间。
 - [Slidedog](https://slidedog.com) - 多媒体演示工具。将 PowerPoint、PDF、视频和网页整合为一个无缝的演示。
 - [mmhmm](https://www.mmhmm.app) - 用于视频演示的虚拟摄像头应用。为视频通话添加幻灯片、特效和动态布局。
 - [Obsidian](https://obsidian.md) - 支持基于 Markdown 的演示插件的笔记应用。非常适合知识驱动型演示。
@@ -163,6 +165,7 @@
 - [Microsoft Copilot Pro for PowerPoint](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-copilot-pro) - 在 PowerPoint 中直接提供 AI 协助。设计建议和内容生成。
 - [Google Gemini in Slides](https://workspace.google.com) - 在 Google Slides 中提供 AI 驱动的内容建议和设计协助。
 - [Marp VS Code Extension](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) - 在 VS Code 中直接编辑 Marp 演示文稿并实时预览。
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/) - 适用于 OBS Studio 的插件，将 PowerPoint 和 PDF 演示文稿的观众画面和演讲者视图分为两个独立的来源。
 - [Reveal.js Plugins](https://revealjs.com/plugins/) - 适用于 Reveal.js 演示文稿的广泛插件生态系统。
 
 ## 贡献

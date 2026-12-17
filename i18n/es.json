@@ -114,6 +114,8 @@
         "openoffice": "Otra herramienta de presentación gratuita y de código abierto con amplio soporte de formatos.",
         "beamer": "Clase de documento LaTeX para crear presentaciones. Perfecto para presentaciones académicas y científicas con fórmulas complejas.",
         "pitchdeck": "Herramienta especializada para presentaciones de startups. Plantillas y guía basadas en presentaciones exitosas de recaudación de fondos.",
+        "stagedeck": "Ordena las presentaciones de PowerPoint y PDF y muestra las diapositivas y las notas del ponente en pantallas independientes.",
+        "protimer": "Muestra la cuenta atrás en el monitor del ponente y permite ajustar el tiempo desde la mesa de control durante la charla.",
         "slidedog": "Herramienta de presentación multimedia. Combina PowerPoint, PDFs, videos y páginas web en una presentación fluida.",
         "mmhmm": "Aplicación de cámara virtual para presentaciones en video. Añade diapositivas, efectos y diseños dinámicos a videollamadas.",
         "obsidian": "Aplicación de toma de notas con soporte para plugins de presentación basados en markdown. Excelente para presentaciones basadas en conocimiento.",
@@ -156,6 +158,7 @@
         "copilotpro": "Asistencia de IA directamente en PowerPoint. Sugerencias de diseño y generación de contenido.",
         "gemini": "Sugerencias de contenido impulsadas por IA y asistencia de diseño en Google Slides.",
         "marpvscode": "Edita presentaciones Marp directamente en VS Code con vista previa en tiempo real.",
+        "pptbridge": "Complemento de OBS Studio que ofrece fuentes independientes para las diapositivas del público y la vista del moderador en presentaciones de PowerPoint y PDF.",
         "revealjsplugins": "Extenso ecosistema de plugins para presentaciones Reveal.js."
       }
     }
