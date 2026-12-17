@@ -114,6 +114,8 @@
         "openoffice": "Another free, open-source presentation tool with broad format support.",
         "beamer": "LaTeX document class for creating presentations. Perfect for academic and scientific presentations with complex formulas.",
         "pitchdeck": "Specialized tool for startup pitch decks. Templates and guidance from successful fundraising decks.",
+        "stagedeck": "Queue PowerPoint and PDF talks and send slides and presenter notes to separate screens.",
+        "protimer": "Show a countdown on the speaker monitor and adjust the remaining time from the control desk.",
         "slidedog": "Multimedia presentation tool. Combine PowerPoint, PDFs, videos, and web pages in one seamless presentation.",
         "mmhmm": "Virtual camera app for video presentations. Add slides, effects, and dynamic layouts to video calls.",
         "obsidian": "Note-taking app with markdown-based presentation plugin support. Great for knowledge-driven presentations.",
@@ -156,6 +158,7 @@
         "copilotpro": "AI assistance directly in PowerPoint. Design suggestions and content generation.",
         "gemini": "AI-powered content suggestions and design assistance in Google Slides.",
         "marpvscode": "Edit Marp presentations directly in VS Code with live preview.",
+        "pptbridge": "OBS Studio plugin with separate sources for audience slides and presenter view in PowerPoint and PDF presentations.",
         "revealjsplugins": "Extensive plugin ecosystem for Reveal.js presentations."
       }
     }

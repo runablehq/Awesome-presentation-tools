@@ -126,6 +126,8 @@
 - [Apache OpenOffice Impress](https://www.openoffice.org/product/impress.html) - Еще один бесплатный инструмент для презентаций с открытым исходным кодом и широкой поддержкой форматов.
 - [Beamer](https://www.ctan.org/pkg/beamer) - Класс документов LaTeX для создания презентаций. Идеально подходит для академических и научных презентаций со сложными формулами.
 - [Pitch Deck](https://pitchdeck.com) - Специализированный инструмент для создания презентаций стартапов. Шаблоны и рекомендации из успешных презентаций для привлечения инвестиций.
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - Позволяет поставить презентации PowerPoint и PDF в очередь и вывести слайды и заметки докладчика на разные экраны.
+- [ProTimer](https://srdjankotarlic.github.io/protimer/) - Показывает оставшееся время на мониторе докладчика. Оператор может изменить время прямо во время выступления.
 - [Slidedog](https://slidedog.com) - Инструмент для мультимедийных презентаций. Объединяйте PowerPoint, PDF, видео и веб-страницы в одной презентации.
 - [mmhmm](https://www.mmhmm.app) - Приложение виртуальной камеры для видеопрезентаций. Добавляйте слайды, эффекты и динамические макеты в видеозвонки.
 - [Obsidian](https://obsidian.md) - Приложение для заметок с поддержкой плагинов для презентаций на основе Markdown. Отлично подходит для презентаций, основанных на знаниях.
@@ -163,6 +165,7 @@
 - [Microsoft Copilot Pro for PowerPoint](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-copilot-pro) - Искусственный интеллект прямо в PowerPoint. Предложения по дизайну и генерация контента.
 - [Google Gemini in Slides](https://workspace.google.com) - Предложения контента и помощь в дизайне с поддержкой ИИ в Google Slides.
 - [Marp VS Code Extension](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) - Редактируйте презентации Marp прямо в VS Code с функцией предварительного просмотра.
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/) - Плагин для OBS Studio с отдельными источниками для показа слайдов зрителям и режима докладчика в презентациях PowerPoint и PDF.
 - [Reveal.js Plugins](https://revealjs.com/plugins/) - Обширная экосистема плагинов для презентаций Reveal.js.
 
 ## Внести вклад

@@ -126,6 +126,8 @@ Outils spécialisés pour les présentations basées sur les données, les graph
 - [Apache OpenOffice Impress](https://www.openoffice.org/product/impress.html) - Autre outil de présentation gratuit et open-source avec une large prise en charge des formats.
 - [Beamer](https://www.ctan.org/pkg/beamer) - Classe de document LaTeX pour créer des présentations. Parfait pour les présentations académiques et scientifiques avec des formules complexes.
 - [Pitch Deck](https://pitchdeck.com) - Outil spécialisé pour les présentations de startups. Modèles et conseils issus de présentations ayant réussi à lever des fonds.
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - Préparez les fichiers PowerPoint et PDF dans l’ordre de passage et affichez les diapositives et les notes sur deux écrans distincts.
+- [ProTimer](https://srdjankotarlic.github.io/protimer/fr/) - Affiche le temps restant sur le moniteur de retour de l’intervenant. La régie peut ajuster le décompte en direct.
 - [Slidedog](https://slidedog.com) - Outil de présentation multimédia. Combinez PowerPoint, PDF, vidéos et pages web dans une présentation fluide.
 - [mmhmm](https://www.mmhmm.app) - Application de caméra virtuelle pour présentations vidéo. Ajoutez des diapositives, effets et mises en page dynamiques aux appels vidéo.
 - [Obsidian](https://obsidian.md) - Application de prise de notes avec support de plugins de présentation basés sur markdown. Idéal pour les présentations axées sur la connaissance.
@@ -163,6 +165,7 @@ Améliorez les outils existants avec des fonctionnalités supplémentaires.
 - [Microsoft Copilot Pro for PowerPoint](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-copilot-pro) - Assistance IA directement dans PowerPoint. Suggestions de conception et génération de contenu.
 - [Google Gemini in Slides](https://workspace.google.com) - Suggestions de contenu et assistance à la conception alimentées par l'IA dans Google Slides.
 - [Marp VS Code Extension](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) - Éditez les présentations Marp directement dans VS Code avec aperçu en direct.
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/fr/) - Extension pour OBS Studio qui sépare les diapositives destinées au public de la vue du présentateur pour les fichiers PowerPoint et PDF.
 - [Reveal.js Plugins](https://revealjs.com/plugins/) - Écosystème de plugins étendu pour les présentations Reveal.js.
 
 ## Contribuer

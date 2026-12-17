@@ -126,6 +126,8 @@
 - [Apache OpenOffice Impress](https://www.openoffice.org/product/impress.html) - もう一つの無料のオープンソースプレゼンテーションツールで、幅広いフォーマットをサポート。
 - [Beamer](https://www.ctan.org/pkg/beamer) - プレゼンテーション作成用のLaTeXドキュメントクラス。複雑な数式を含む学術・科学的プレゼンテーションに最適。
 - [Pitch Deck](https://pitchdeck.com) - スタートアップのピッチデック専用ツール。成功した資金調達デックからのテンプレートとガイダンスを提供。
+- [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - PowerPointとPDFの資料を登壇順に並べ、スライドと発表者用ノートを別々の画面に表示できます。
+- [ProTimer](https://srdjankotarlic.github.io/protimer/ja/) - 登壇者のモニターに残り時間を表示し、講演中でも進行卓から時間を調整できます。
 - [Slidedog](https://slidedog.com) - マルチメディアプレゼンテーションツール。PowerPoint、PDF、動画、ウェブページを一つのシームレスなプレゼンテーションに統合。
 - [mmhmm](https://www.mmhmm.app) - ビデオプレゼンテーション用のバーチャルカメラアプリ。ビデオ通話にスライド、エフェクト、ダイナミックなレイアウトを追加。
 - [Obsidian](https://obsidian.md) - マークダウンベースのプレゼンテーションプラグインをサポートするノート取りアプリ。知識駆動型プレゼンテーションに最適。
@@ -163,6 +165,7 @@
 - [Microsoft Copilot Pro for PowerPoint](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-copilot-pro) - PowerPoint内で直接利用できるAIアシスタンス。デザイン提案やコンテンツ生成を行います。
 - [Google Gemini in Slides](https://workspace.google.com) - Google Slidesでのコンテンツ提案とデザインアシスタンスをAIパワーで実現します。
 - [Marp VS Code Extension](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) - VS Code内でMarpプレゼンテーションをライブプレビューで直接編集できます。
+- [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/ja/) - PowerPointやPDFのスライドと発表者用の画面を別々のソースとして扱えるOBS Studioプラグインです。
 - [Reveal.js Plugins](https://revealjs.com/plugins/) - Reveal.jsプレゼンテーション用の豊富なプラグインエコシステム。
 
 ## 貢献する
