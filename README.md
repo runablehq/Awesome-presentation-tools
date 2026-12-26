@@ -39,6 +39,7 @@ AI-powered tools that generate presentations from prompts, content, or simple te
 - [Simplified](https://simplified.com) - All-in-one AI content creation platform with presentation maker. Includes design, video, and copywriting tools.
 - [Designs.ai](https://designs.ai) - AI-powered creative suite with presentation maker, logo creator, and video editor.
 - [Slideoo](https://slideoo.ai) - AI presentation maker that transforms documents and ideas into slides. Real-time collaboration and export to multiple formats.
+- [Cotton](https://www.heycotton.app/for/presentation-designers) - AI assistant in Chrome for presentation designers. Reads the client's old PowerPoint slide by slide and the client's website, and takes kickoff call notes with no bot in the room.
 - [PopAI](https://www.popai.pro) - AI assistant for creating presentations with smart content suggestions and visual enhancements.
 - [Kroma.ai](https://kroma.ai) - AI-powered presentation tool focused on sales and marketing decks. Automatic design suggestions and content optimization.
 
