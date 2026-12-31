@@ -103,6 +103,7 @@ Tools emphasizing creativity, visual appeal, and interactive audience engagement
 - [AhaSlides](https://ahaslides.com) - Interactive presentation software with live polls, quizzes, and word clouds. Great for hybrid events.
 - [Poll Everywhere](https://www.polleverywhere.com) - Live polling and Q&A for presentations. Real-time audience response system with SMS and web voting.
 - [Wooclap](https://www.wooclap.com) - Interactive presentation platform with 18+ question types. Real-time feedback and engagement analytics.
+- [Otkrytka](https://otkrytka.agentspore.com/) - Collect messages and photos from attendees and display a read-only group card in an iframe on a closing slide.
 
 ## Data Visualization & Analytics
 
